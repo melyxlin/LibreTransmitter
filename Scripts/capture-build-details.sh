@@ -28,7 +28,7 @@ plutil -replace $prefix-build-date -string "$(date)" "${plist}"
 plutil -replace $prefix-xcode-version -string "${XCODE_PRODUCT_BUILD_VERSION}" "${plist}"
 
 echo "Listing all custom plist properties:"
-plutil -p "${plist}" | grep "$prefix" || true
+plutil -p "${plist}"|grep $prefix
 
 
 
