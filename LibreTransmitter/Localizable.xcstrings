@@ -573,6 +573,9 @@
         }
       }
     },
+    "Could not read streaming credentials from this sensor" : {
+      "comment" : "error description for PairingError.gen2CredentialsUnavailable"
+    },
     "Dexcom Share" : {
       "comment" : "The title of the Dexcom Share service\n   Title for the CGMManager option",
       "extractionState" : "manual",
@@ -1014,6 +1017,12 @@
           }
         }
       }
+    },
+    "Hold the top of your phone still against the sensor until the scan finishes, and try again" : {
+      "comment" : "Recovery suggestion for PairingError.readInterrupted"
+    },
+    "Libre 2 Gen 2 keys not downloaded" : {
+      "comment" : "error description for PairingError.gen2KeysUnavailable"
     },
     "mg/dL" : {
       "comment" : "The short unit display string for milligrams of glucose per decilter",
@@ -1459,6 +1468,9 @@
         }
       }
     },
+    "Nothing was installed. Try again on a different network, and report it if it keeps failing" : {
+      "comment" : "Recovery suggestion for PairingError.gen2KeysRejected"
+    },
     "OK" : {
       "comment" : "Sensor state description for the valid state",
       "extractionState" : "manual",
@@ -1763,6 +1775,18 @@
           }
         }
       }
+    },
+    "The downloaded Libre 2 Gen 2 keys failed their integrity check" : {
+      "comment" : "error description for PairingError.gen2KeysRejected"
+    },
+    "The sensor scan was interrupted" : {
+      "comment" : "error description for PairingError.readInterrupted"
+    },
+    "This phone needs to download the Libre 2 Gen 2 keys once before it can pair this sensor. Connect to Wi-Fi or cellular data and scan again. Your sensor is not affected." : {
+      "comment" : "Recovery suggestion for PairingError.gen2KeysUnavailable"
+    },
+    "This sensor uses a newer security generation that is not fully supported yet" : {
+      "comment" : "Recovery suggestion for PairingError.gen2CredentialsUnavailable"
     },
     "U" : {
       "comment" : "The short unit display string for international units of insulin",

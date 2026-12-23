@@ -8993,6 +8993,7 @@
     },
     "Most libre 1 and libre 2 sensors are supported, except North America Libre 2; see readme.md for details." : {
       "comment" : "Label text for step 3 of connection setup",
+      "extractionState" : "stale",
       "localizations" : {
         "ar" : {
           "stringUnit" : {
@@ -9133,6 +9134,9 @@
           }
         }
       }
+    },
+    "Most libre 1 and libre 2 sensors are supported, including Libre 2 generation 2 and Libre 2 Plus sensors; see readme.md for details." : {
+      "comment" : "Label text for step 3 of connection setup"
     },
     "New Device Setup" : {
       "localizations" : {
